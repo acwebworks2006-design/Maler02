@@ -1,15 +1,16 @@
 {
-  "name": "mm-home-maler",
+  "name": "mm-home-maler-02",
   "version": "1.0.0",
-  "description": "MM Home – Ihr Maler | Maximilian Hoffmann | Vollersode",
   "private": true,
+  "description": "MM Home – Maler Maximilian Hoffmann Website",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acwebworks2006-design/Maler02.git"
+  },
   "scripts": {
     "start": "node server.js"
   },
   "engines": {
-    "node": ">=18"
-  },
-  "dependencies": {
-    "express": "^4.21.2"
+    "node": ">=20"
   }
 }
